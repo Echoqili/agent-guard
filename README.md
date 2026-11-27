@@ -42,6 +42,12 @@ git clone https://github.com/Echoqili/agent-guard.git ~/.gemini/config/plugins/a
 agy plugin enable agent-guard
 ```
 
+**npm / npx** (no Git required — installs into `~/.gemini/config/plugins` and runs self-tests):
+```bash
+npx -y @echoqili/agent-guard
+agy plugin enable agent-guard
+```
+
 > **macOS note:** if you start Antigravity from Dock/Finder and Node.js was installed via Homebrew or NVM, the GUI process may not see `node` on its `PATH` and the hooks will silently do nothing. Launch Antigravity from a terminal (which has your shell `PATH`), or register the path globally:
 > `launchctl setenv PATH "/opt/homebrew/bin:/usr/local/bin:$PATH"` then restart the client.
 

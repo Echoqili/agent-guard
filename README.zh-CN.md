@@ -36,6 +36,12 @@ irm https://raw.githubusercontent.com/Echoqili/agent-guard/main/install.ps1 | ie
 curl -fsSL https://raw.githubusercontent.com/Echoqili/agent-guard/main/install.sh | sh
 ```
 
+**npm / npx**（无需 Git，安装到 `~/.gemini/config/plugins` 并自动跑自测）：
+```bash
+npx -y @echoqili/agent-guard
+agy plugin enable agent-guard
+```
+
 > **macOS 注意**：若从 Dock/Finder 启动客户端，而 Node.js 由 Homebrew / NVM 安装，GUI 进程的 PATH 里可能没有 `node`，钩子会静默失效。请从终端启动 Antigravity，或执行 `launchctl setenv PATH "/opt/homebrew/bin:/usr/local/bin:$PATH"` 后重启客户端。
 
 ## 使用方法
