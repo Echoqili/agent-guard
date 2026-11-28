@@ -1,5 +1,4 @@
 {
-  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "agent-guard",
   "displayName": "Agent Guard",
   "version": "0.1.0",
@@ -11,8 +10,6 @@
   },
   "homepage": "https://github.com/Echoqili/agent-guard",
   "repository": "https://github.com/Echoqili/agent-guard",
-  "license": "MIT",
-  "keywords": ["security", "safety", "git", "checkpoint", "rollback"],
   "suggestedPrompts": [
     "What files did you change in this turn?",
     "Roll back all edits from the last turn",
