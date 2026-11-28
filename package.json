@@ -1,49 +1,45 @@
 {
-  "name": "@echoqili/agent-guard",
-  "version": "0.1.0",
-  "description": "Zero-dependency safety net for Google Antigravity: blocks catastrophic shell commands, gates destructive git/SQL/publish ops, snapshots every turn to git refs, and rolls back cleanly.",
-  "bin": {
-    "agent-guard": "bin/install.mjs"
-  },
-  "files": [
-    "assets/",
-    "bin/",
-    "scripts/",
-    "skills/",
-    "plugin.json",
-    "hooks.json",
-    "CHANGELOG.md",
-    "README.md",
-    "README.zh-CN.md",
-    "LICENSE",
-    "install.sh",
-    "install.ps1"
-  ],
-  "scripts": {
-    "test": "node scripts/guard.test.mjs"
-  },
-  "engines": {
-    "node": ">=20"
-  },
-  "keywords": [
-    "antigravity",
-    "security",
-    "safety",
-    "git",
-    "checkpoint",
-    "rollback"
-  ],
+  "name": "agy-agent-guard",
+  "version": "0.1.1",
+  "description": "Zero-dependency safety net & automatic per-turn git checkpoints plugin for Google Antigravity",
+  "type": "module",
+  "license": "MIT",
   "author": {
     "name": "Echoqili",
     "url": "https://github.com/Echoqili"
   },
-  "license": "MIT",
-  "homepage": "https://github.com/Echoqili/agent-guard#readme",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Echoqili/agent-guard.git"
   },
-  "bugs": {
-    "url": "https://github.com/Echoqili/agent-guard/issues"
-  }
+  "homepage": "https://github.com/Echoqili/agent-guard",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "agy-agent-guard": "./bin/cli.mjs"
+  },
+  "files": [
+    "plugin.json",
+    "hooks.json",
+    "assets/",
+    "bin/",
+    "scripts/",
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/guard.test.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "antigravity-plugin",
+    "ai-agent",
+    "git-checkpoint",
+    "safety"
+  ]
 }

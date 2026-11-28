@@ -1,7 +1,7 @@
 {
   "name": "agent-guard",
   "displayName": "Agent Guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency safety net for Google Antigravity: blocks catastrophic shell commands, gates destructive git/SQL/publish ops, snapshots every turn to git refs, and rolls back cleanly.",
   "logo": "assets/logo.svg",
   "author": {

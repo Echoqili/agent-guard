@@ -4,14 +4,14 @@
       {
         "matcher": "run_command",
         "hooks": [
-          { "type": "command", "command": "node scripts/guard.mjs pre-tool", "timeout": 5 }
+          { "type": "command", "command": "node ./scripts/guard.mjs pre-tool", "timeout": 5 }
         ]
       }
     ]
   },
   "agent-guard-checkpoint": {
     "PreInvocation": [
-      { "type": "command", "command": "node scripts/guard.mjs checkpoint", "timeout": 20 }
+      { "type": "command", "command": "node ./scripts/guard.mjs checkpoint", "timeout": 20 }
     ]
   }
 }
